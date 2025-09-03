@@ -23,3 +23,45 @@
 3. Lancia:
    ```bat
    powershell -NoProfile -ExecutionPolicy Bypass -File "%USERPROFILE%\Desktop\PC_Report.ps1"
+
+🧭 Cosa contiene il report
+
+SYSTEMINFO (OS, patch, rete base)
+
+CPU_INFO, MOTHERBOARD_INFO, BIOS_INFO, SYSTEM_UUID, SYSTEM_MODEL, CHASSIS_INFO
+
+MEMORY_MODULES (banchi RAM con seriali, speed)
+
+GPU_INFO, MONITORS
+
+DISKDRIVE, PARTITIONS, VOLUMES
+
+NETWORK_ADAPTERS, IPCONFIG, ROUTE_TABLE, ARP_CACHE
+
+PNP_ENTITIES, AUDIO_DEVICES, PRINTERS, USB_TREE
+
+DRIVERS, HOTFIXES, SERVICES, TASKLIST
+
+POWER_REPORTS (se admin)
+
+🛡️ Privacy & sicurezza
+
+Il report può includere seriali hardware, UUID macchina, indirizzi IP/MAC.
+
+Condividilo solo con persone/contesti fidati. Prima di pubblicarlo, valuta un redact.
+
+🧯 Troubleshooting
+
+Non parte / accesso negato → Apri CMD come Amministratore e usa ExecutionPolicy Bypass (vedi comando sopra).
+
+Sezioni vuote o errori → Alcuni sistemi bloccano WMI/CIM. Riprova come Admin.
+
+Battery report mancante → Su desktop senza batteria è normale.
+
+🛠️ Roadmap (idee)
+
+Opzione -Csv per generare anche CSV affiancati.
+
+Opzione -OutDir per scegliere la cartella di output.
+
+Modalità -Lite (solo hardware core) e -Full (tutto)
