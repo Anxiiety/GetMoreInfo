@@ -1,0 +1,10 @@
+# Windows / PowerShell
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Output del tool (se lo metti nella repo per test)
+PC_REPORT_*.txt
+*.html  # powercfg energy/battery report se li esporti accanto
